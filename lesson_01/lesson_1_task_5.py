@@ -1,0 +1,13 @@
+def tel_numbers(num):
+    print(num)
+tel_numbers(8)
+tel_numbers(8)
+tel_numbers(0)
+tel_numbers(0)
+tel_numbers(5)
+tel_numbers(5)
+tel_numbers(5)
+tel_numbers(3)
+tel_numbers(5)
+tel_numbers(3)
+tel_numbers(5)
