@@ -36,10 +36,10 @@ def test_fill_form():
 
     poles = [
         "#first-name", "#last-name", "#address",
-        "#city", "#country", "#e-mail", "#phone", "#company"]
+        "#city", "#country", "#e-mail", "#job-position", "#phone", "#company"]
     for pole in poles:
         pole_class = driver.find_element(
             By.CSS_SELECTOR, pole).get_attribute("class")
-    assert pole_class == "alert py-2 alert-success"
+        assert pole_class == "alert py-2 alert-success"
 
     driver.quit()
